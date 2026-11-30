@@ -20,7 +20,7 @@ nom = "8"
 x12-types-macros = { version = "0.2.3", path = "x12-types-macros" }
 
 [dev-dependencies]
-pretty_env_logger = "0.5"
+pretty_env_logger = "0.6"
 
 [workspace]
 members = ["x12-types-macros"]
